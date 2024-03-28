@@ -11,6 +11,8 @@
 * [Building Adam's demo](#building-adams-demo)
 * [No installation required](#no-installation-required)
 
+
+****
 <!--TOC-->
 
 ## Building CGAL Libraries and Executables based on CGAL
@@ -86,7 +88,7 @@ components of CGAL, e.g.,
 or configuring external libraries, e.g.,
 
 ``` {.bash}
- -DWITH_MPFI=ON -DWITH_RS=ON -DWITH_LEDA=ON -DLEDA_CXX_FLAGS=-ffriend-injection -DLEDA_INCLUDE_DIR=$EXACUS_LEDA/incl/ -DLEDA_LIBRARIES=$EXACUS_LEDA/libleda.so -DLEDA_LINKER_FLAGS=-lX11  
+ -DWITH_MPFI=ON -DWITH_RS=ON -DWITH_LEDA=ON -DLEDA_CXX_FLAGS=-ffriend-injection -DLEDA_INCLUDE_DIR=$EXACUS_LEDA/incl/ -DLEDA_LIBRARIES=$EXACUS_LEDA/libleda.so -DLEDA_LINKER_FLAGS=-lX11
 ```
 
 or any other option valid for `cmake`, e.g.
@@ -215,7 +217,7 @@ Remarks on this:
     problem.
 -   It might be possible to add such a warning (work in progress).
 
-Finally, she's happy about Adam's cute pictures.
+Finally, she's happy about Adam's cool figures.
 
 ## No installation required
 

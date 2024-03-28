@@ -451,7 +451,6 @@ Git enables some further developments that can be considered:
 
 ## Resources
 
--   [SO Definitive
-    Guide](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
+-   [Definitive Guide on Stack Overflow](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
 -   [Official Git Page](https://git-scm.com/)
 -   [learn github](https://skills.github.com/)

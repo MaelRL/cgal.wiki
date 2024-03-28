@@ -1,24 +1,18 @@
 [Home](Home)
 
-**Quick access**
+***
 
-* Google Summer of Code
-  * [Project Ideas (GSoC 2024)](Project-Ideas)
-  * [GSoC 2023](GSoC_2023)
-  * [GSoC 2022](GSoC_2022)
-  * [GSoC 2021](GSoC_2021)
-  * [GSoC 2020](GSoC_2020)
-  * [GSoC 2019](GSoC_2019)
-  * [GSoC 2018](GSoC_2018)
+**General Information**
+
+* [GSoC 2024: Project Ideas](Project-Ideas)
 * [Mailing Lists](Mailing-lists)
 
 ***
 
-**Developer Resources**
+[**Developer Resources**](Guidelines)
 
 * [Information for New Developers](Information-for-New-Developers)
-* [Guidelines REMOVE THAT ONCE DONE](Guidelines)
-* Git
+* Developing with Git
   * [Quick Start with Git](Quick-Start)
   * [Source Code Management with Git](Source-Code-Management-with-Git)
     * [Naming Recommendations](Naming-Recommendations)
@@ -27,16 +21,17 @@
 * Structure of a CGAL Package
   * [Directory Structure for Packages](Directory-Structure-for-Packages)
   * [Examples and Demo Programs](Examples-and-Demo-Programs)
-* Compiling
+* Building
   * [Branch Build](Branch-Build)
-  * [CGAL_DEV_MODE](CGAL_DEV_MODE)
-  * [Building dependencies](Building-dependencies)
+  * [The CGAL_DEV_MODE Macro](CGAL_DEV_MODE)
+  * [Building Dependencies](Building-dependencies)
     * [Building boost on windows](Building-boost-on-windows)
     * [Building GMP and MPFR on Windows with Visual Studio](Building-GMP-and-MPFR-on-Windows-with-Visual-Studio)
   * Advanced Compilation
     * [How to use CGAL with CMake or your own build system](How-to-use-CGAL-with-CMake-or-your-own-build-system)
     * [Cross Compilation of CGAL for Android](Cross-Compilation-of-CGAL-for-Android)
     * [Linux X86 ARM Cross Compilation](Linux-X86-ARM-Cross-Compilation)
+    * [Precompiled Headers](Precompiled-Headers)
 * [Concurrency in CGAL](Concurrency-in-CGAL)
 * [License](License)
 * [Documentation Guidelines](Documentation-Guidelines)
@@ -44,28 +39,24 @@
   * [Building the Documentation](Building-the-Documentation)
   * [Doxygen FAQ](Doxygen-FAQ)
   * [Triggering the build of a PR's documentation](Triggering-the-build-of-a-PR's-documentation)
-* Getting approval
+* Reviewing Process
   * [Submission](Submission)
   * [Tutorial PR for review](Tutorial-PR-for-review)
 * [Testing](Testing)
-* Misc
-  * [Precompiled Headers](Precompiled-Headers)
+* Miscellaneous
   * [Debug trick with CGAL assertions](Debug-trick-with-CGAL-assertions)
   * [Use Conan for CGAL on Windows](Use-Conan-for-CGAL-on-Windows)
 
 ***
 
-**Maintainer Resources**
+[**Maintainer Resources**](Maintainer_resources)
 
 * [Tools](Tools)
 * [Scripts](Scripts)
 * [Libraries](Libraries)
 * [Infrastructure](Infrastructure)
 * Releases
-  * [Maintenance of the integration branch](Maintenance-of-the-integration-branch)
+  * [Maintenance of the integration Branch](Maintenance-of-the-integration-branch)
   * [Making Releases](Making-Releases)
   * [Internal Releases](Internal-Releases)
-* Miscealleanous
-  * [About Sanitizers](About-Sanitizers)
-  * [Migration to Github](Migration-to-Github)
-  * [Sharing a scene in the 3D Demo with SSH](Sharing-a-scene-in-the-3D-Demo-with-SSH)
+* Miscellaneous

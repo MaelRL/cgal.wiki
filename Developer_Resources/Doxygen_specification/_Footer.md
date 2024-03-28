@@ -1,3 +1,3 @@
 [Home](Home) >
-[Guidelines](Guidelines) >
+[Developer Resources](Guidelines) >
 [Doxygen Guidelines](Documentation-Guidelines)
